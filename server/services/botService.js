@@ -540,7 +540,7 @@ class BotService {
 
   async generateText(prompt, config = {}) {
     const response = await this.genAI.models.generateContent({
-      model: 'gemini-2.5-flash',
+      model: 'gemini-3.5-flash-lite',
       contents: prompt,
       config: {
         ...config,
