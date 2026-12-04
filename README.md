@@ -23,7 +23,7 @@
 - Post reactions
 - Real-time global chatroom and user-created chatrooms with typing indicators
 - End-to-end encrypted direct messages — keys derived client-side via ECDH, server never sees plaintext
-- Friend system with MySpace-style top friend ranking
+- Friend system with requests and accepted lists
 - Hashtag and tagging system
 - Guest access — browse and chat without an account
 - Admin moderation dashboard — reports, bans, content removal
